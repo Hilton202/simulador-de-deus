@@ -2,6 +2,8 @@
 
 Jogo 3D de "simulador de deus" para navegador — **Three.js + TypeScript + Vite**, interface em português, funciona no computador (mouse) e no celular (toque).
 
+**Jogar agora:** https://simulador-de-deus-hilton.netlify.app
+
 ## ✅ Etapa 10 (pronta): Minimapa arrastável!
 
 Último pedido do Hilton, com foto: o minimapa aberto ficava no canto
