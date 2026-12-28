@@ -1,0 +1,25 @@
+{
+  "name": "simulador-de-deus",
+  "version": "0.10.0",
+  "description": "Jogo 3D simulador de deus para navegador (Three.js + TypeScript + Vite)",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "teste": "tsx testes/logica.test.ts && tsx testes/agentes.test.ts && tsx testes/poderes.test.ts && tsx testes/conversa.test.ts && tsx testes/religiao.test.ts && tsx testes/comunidades.test.ts && tsx testes/politica.test.ts && tsx testes/etapa8.test.ts && tsx testes/etapa9.test.ts && tsx testes/etapa10.test.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.188.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
